@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto | OrganiQ</title>
+    <!-- Favicon link-->
+    <link
+      rel="icon"
+      href="../../assets/ico/Ico-logo.webp"
+      type="image/x-icon"
+    />
+
+    <!-- file path: "..".css -->
+    <link rel="stylesheet" href="../../css/main.css" />
+    <link rel="stylesheet" href="../../css/config/comunes.css" />
+    <link rel="stylesheet" href="../../css/pages/sub-pages/Contacto.css" />
+  </head>
+  <body>
+    <!-- Header - nav -->
+    <div id="header"></div>
+    <h1>Contacto</h1>
+
+    <!-- Contact Section / Sección de Contacto -->
+    <main class="contacto">
+      <div class="contenedor contenedor-contacto">
+
+        <!-- Form Section / Sección de Form -->
+        <section class="formulario">
+          <h2><strong>Mantente en contacto</strong> con nosotros</h2>
+          <div class="form-contacto">
+            <form action="registro.php" method="post">
+              <input
+                class="form-control"
+                type="text"
+                placeholder="Nombre"
+                required
+              />
+              <input
+                class="form-control"
+                type="text"
+                placeholder="Apellido"
+                required
+              />
+              <input
+                class="form-control"
+                type="tel"
+                placeholder="Telefono"
+                required
+              />
+              <input
+                class="form-control"
+                type="email"
+                placeholder="Correo electronico"
+                required
+              />
+
+              <textarea
+                class="form-control textarea-noresize"
+                rows="5"
+                required
+                placeholder="Deje su mensaje"
+              ></textarea>
+              <input
+                class="form-control"
+                type="text"
+                placeholder="Captcha: 3 + 2 = ?"
+                required
+              />
+
+              <div>
+                <input
+                  type="checkbox"
+                  class="check-acepto"
+                  required
+                  id="acepto"
+                />
+                <label for="acepto"
+                  >He leido y acepto los
+                  <a href="#" class="enlace-aceptar" target="_blank"
+                    >terminos y condiciones</a
+                  >
+                  de acerca de la privacidad de mis datos personales
+                </label>
+              </div>
+
+              <div>
+                <input
+                  class="boton-enviar"
+                  type="submit"
+                  value="Enviar mensaje"
+                />
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- Contact Information Section / Sección de Información de Contacto -->
+        <section class="info-contacto">
+          <h2><strong>Encuéntranos</strong> como</h2>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laborum,
+            dolores assumenda harum officiis fuga cum voluptatum.
+          </p>
+          <p><strong>Dirección:</strong> Av. Brasil 1729, Jesús María 15084</p>
+          <p><strong>Email:</strong> info@organiQ.com</p>
+          <p><strong>Teléfono:</strong> +51 984 567 890</p>
+
+          <div class="Social-contact">
+            <span><strong>Contáctenos a:</strong></span>
+            <div class="Social-icons-contact">
+              <a aria-label="WhatsApp" href="https://www.whatsApp.com/">
+                <i class="fa-brands fa-whatsapp"></i
+              ></a>
+              <a aria-label="Instagram" href="https://www.instagram.com/"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a aria-label="facebook" href="https://www.facebook.com/"
+                ><i class="fa-brands fa-facebook"></i
+              ></a>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Maps Section / Sección de Mapa -->
+    <section class="mapa">
+      <iframe
+        class="ajustar-mapa"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.520539458683!2d-77.05732812405019!3d-12.076474642456482!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c90045225019%3A0x631747dffc5c958e!2sOrganiQ!5e0!3m2!1sen!2spe!4v1745190381798!5m2!1sen!2spe"
+        width="600"
+        height="450"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        aria-label="Mapa de ubicación de OrganiQ"
+      ></iframe>
+    </section>
+
+    <section class="suscripcion">
+      <div class="contenedor contenedor-suscripcion">
+        <h2>SUSCRÍBETE A NUESTRO BOLETÍN</h2>
+        <p>
+          Recibe las últimas noticias y ofertas exclusivas directamente en tu
+          bandeja de entrada.
+        </p>
+        <form action="suscripción.php" method="post">
+          <input
+            class="form-control"
+            type="email"
+            placeholder="Correo electrónico"
+            required
+          />
+          <input class="boton-supcricion" type="submit" value="Suscribirse" />
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+    <!-- Scripts -->
+    <script type="module" src="../../js/app.js"></script>
+  </body>
+</html>

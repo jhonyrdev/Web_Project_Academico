@@ -1,0 +1,86 @@
+
+/* Contacto */
+.contenedor-contacto {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem; 
+  flex-wrap: wrap; 
+}
+
+.formulario,
+.info-contacto {
+  flex: 1 1 45%; 
+  box-sizing: border-box;
+}
+
+.formulario h2,
+.info-contacto h2{
+  text-align: start;
+  color: var(--texto-oscuro);
+  font-size: clamp(1.5rem, 2.5vw, 1.75rem);
+  font-weight: 200;
+}
+
+.formulario h2 strong,
+.info-contacto h2 strong{
+  font-weight: bold;
+}
+
+/* Sección formulario Contacto */
+.form-contacto {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: var(--texto-claro);
+  border-radius: 10px;
+  box-shadow: 0 4px 12px var(--fondo-opacidad);
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  padding: 1em 0;
+  margin-bottom: 0.5em;
+  font: inherit;
+  border: none;
+  outline: none;
+  border-bottom: 1px solid var(--verde-bosque);
+  color: var(--texto-oscuro);
+}
+
+.boton-enviar{
+  width: 100%;
+  margin-top: 20px;
+  font: inherit;
+  background-color: var(--verde-hoja);
+  color: var(--texto-claro);
+  padding: 1em 1.5em;
+  border: none;
+  cursor: pointer;
+  border-radius: 0.5em;
+}
+.enlace-aceptar{
+  color: var(--verde-musgo);
+  text-decoration: none;
+}
+
+.check-acepto{
+  cursor: pointer;
+}
+
+.textarea-noresize{
+  resize: none;
+}
+
+input::placeholder, textarea ::placeholder, select{
+  color: var(--texto-oscuro);
+}
+
+/* Sección info Contacto */
+
+/* Sección mapa */
+.ajustar-mapa {
+  width: 100%
+}
+/* Sección Suscripción Contacto */
+

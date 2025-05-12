@@ -1,0 +1,63 @@
+/* Sección Nosotros */
+.nosotros h2{
+  text-align: center;
+  color: var(--texto-oscuro);
+  font-size: clamp(1.5rem, 2.5vw, 1.75rem);
+  font-weight: 200;
+}
+
+.nosotros h2 strong{
+  font-weight: bold;
+}
+
+.contenedor-nosotros {
+  display: flex;
+  justify-content: space-between;
+  gap: clamp(1em, 2vw, 2em);
+}
+
+.img-nosotros, .info-nosotros {width: 50%;}
+
+.img-nosotros img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Sección video */
+.ajustar-video{
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+
+/* Seccion Equipo */
+.equipo {
+  text-align: center;
+}
+
+.equipo h2{
+  text-align: center;
+  color: var(--texto-oscuro);
+  font-size: clamp(1.5rem, 2.5vw, 1.75rem);
+  font-weight: 200;
+}
+
+.equipo h2 strong{
+  font-weight: bold;
+}
+
+.miembro {
+  margin-bottom: 20px;
+}
+
+.miembro h3 {
+  margin: 0;
+  font-size: clamp(1rem, 1.8vw, 1.125rem);
+}
+
+.miembro p {
+  margin: 5px 0;
+  color: var(--texto-oscuro-2);
+}
