@@ -16,16 +16,6 @@ h2{
     text-align: center;
 }
 
-.contenedor {
-    max-width: 70%;
-    margin: auto;
-}
-
-.espaciado {
-    padding-top: 90px;
-    padding-bottom: 90px;
-}
-
 .fila {
     display: flex;
     justify-content: space-between;

@@ -96,8 +96,8 @@ button {
 
 header .contenedor,
 .contenedor {
-  width: clamp(20em, 90vw, 200em);
-  margin: 0 auto;
+  max-width: clamp(30em, 80vw, 70em);
+  margin: auto;
 }
 
 footer {
@@ -131,6 +131,7 @@ footer {
 .testimonio,
 .equipo,
 .blog,
-.PreguntasF {
+.PreguntasF,
+.blog-page {
   padding: 3rem 0;
 }
