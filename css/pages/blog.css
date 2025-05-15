@@ -1,28 +1,19 @@
-:root{
-    --color1: #e3f5e3;
-    --color2: #224525;
-    --color3: #0e2510;
-    --color4: #3a3a3a;
-    --texto: #000000;
-
-    --fuente-principal: "Lora";
-    --fuente-secundaria: "Roboto", sans-serif;
-
+.texto-blog-info h2 {
+  color: var(--verde-pino);
+  text-align: center;
+  margin-bottom: 1rem;
 }
 
-h2{
-    font-family: var(--fuente-principal);
-    color: var(--color2);
-    text-align: center;
+.texto-blog-info p {
+  line-height: 1.5;
 }
 
 .fila {
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 20px;
-    padding-top: 50px;
-    padding-bottom: 50px;
+    gap: 2rem;
+    padding: 1.5rem 0;
 }
 
 .columna {
@@ -46,7 +37,7 @@ h2{
 
 .columna p {
     font-size: 0.95em;
-    color: #555;
+    color: var(--texto-oscuro-2);
 }
 
 .banner-img-blog {
@@ -60,8 +51,7 @@ h2{
 }
 
 .banner-img-blog h1 {
-  color: var(--color3); 
-  font-family: var(--fuente-principal);
+  color: var(--texto-oscuro); 
   font-size: 3rem;
   margin: 0;
 }
@@ -80,9 +70,14 @@ h2{
   flex-wrap: wrap; 
 }
 
-.texto-blog {
+.texto-blog-info {
   flex: 1;
   min-width: 300px;
+}
+
+.texto-blog h2 {
+  color: var(--verde-pino);
+  text-align: center;
 }
 
 .blog-flex img.ajustar_img {
