@@ -1,1 +1,100 @@
-/* Section blog */
+.texto-blog-info h2 {
+  color: var(--verde-pino);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.texto-blog-info p {
+  line-height: 1.5;
+}
+
+.fila {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 1.5rem 0;
+}
+
+.columna {
+    flex: 1 1 calc(25% - 20px);
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.ajustar_img {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+    object-fit: cover;
+}
+
+.columna h3 {
+    margin-top: 10px;
+    font-size: 1.2em;
+    font-weight: 700;
+}
+
+.columna p {
+    font-size: 0.95em;
+    color: var(--texto-oscuro-2);
+}
+
+.banner-img-blog {
+  background-image: url("/assets/img/img-blog/banner-blog1.webp");
+  background-size: cover;
+  background-position: center;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.banner-img-blog h1 {
+  color: var(--texto-oscuro); 
+  font-size: 3rem;
+  margin: 0;
+}
+
+
+#blog{
+    background-color: var(--color1);
+    color: var(--color3);
+}
+
+.blog-flex {
+  display: flex;
+  align-items: center; 
+  justify-content: space-between;
+  gap: 2rem; 
+  flex-wrap: wrap; 
+}
+
+.texto-blog-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.texto-blog h2 {
+  color: var(--verde-pino);
+  text-align: center;
+}
+
+.blog-flex img.ajustar_img {
+  max-width: 400px; 
+  width: 100%;
+  height: auto;
+  flex-shrink: 0;
+  border-radius: 10px;
+}
+
+.columna img {
+  transition: transform 0.3s ease, filter 0.3s ease;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.columna img:hover {
+  transform: scale(1.05); 
+  filter: brightness(1.1) contrast(1.1); 
+}
