@@ -84,3 +84,6 @@ input::placeholder, textarea ::placeholder, select{
 }
 /* Sección Suscripción Contacto */
 
+h1,h2,h3{
+  padding-left: 50px;
+}
