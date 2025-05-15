@@ -121,9 +121,7 @@ footer {
   margin-bottom: 2rem;
 }
 
-.hero {
-  padding: clamp(1.5rem, 5vw, 3rem) 0;
-}
+
 
 .servicios,
 .nosotros,
