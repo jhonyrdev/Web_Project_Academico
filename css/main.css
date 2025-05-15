@@ -114,7 +114,8 @@ footer {
 .nosotros h2,
 .testimonio h2,
 .equipo h2,
-.contenedor-contacto h2{
+.contenedor-contacto h2,
+.table h2{
   text-align: center;
   font-size: clamp(1.8rem, 2.5vw, 2.2rem);
   margin-bottom: 2rem;

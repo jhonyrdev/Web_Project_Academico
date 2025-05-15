@@ -316,17 +316,6 @@
 }
 
 /*selector html de table Impacto*/
-h2 {
-  margin-top: 1em;
-  margin-bottom: 1em;
-  font-family: var(--texto-oscuro);
-  font-size: 40px;
-  font-weight: 200;
-  letter-spacing: 3px;
-  font-family: var(--fuente1);
-  text-align: center;
-  text-transform: uppercase;
-}
 
 table {
   border: 1px solid var(--verde-bosque);
