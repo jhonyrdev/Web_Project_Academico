@@ -1,10 +1,22 @@
 
 /* Contacto */
-.contenedor-contacto {
+.contacto {
   display: flex;
   justify-content: space-between;
   gap: 2rem; 
   flex-wrap: wrap; 
+}
+
+.contacto-banner{
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.ajustar-img{
+  width: 100%;
+  height: auto;
+  
 }
 
 .formulario,
