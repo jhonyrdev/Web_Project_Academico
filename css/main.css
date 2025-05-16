@@ -96,8 +96,8 @@ button {
 
 header .contenedor,
 .contenedor {
-  width: clamp(20em, 90vw, 200em);
-  margin: 0 auto;
+  max-width: clamp(30em, 80vw, 70em);
+  margin: auto;
 }
 
 footer {
@@ -114,15 +114,14 @@ footer {
 .nosotros h2,
 .testimonio h2,
 .equipo h2,
-.contenedor-contacto h2{
+.contenedor-contacto h2,
+.table h2{
   text-align: center;
   font-size: clamp(1.8rem, 2.5vw, 2.2rem);
   margin-bottom: 2rem;
 }
 
-.hero {
-  padding: clamp(1.5rem, 5vw, 3rem) 0;
-}
+
 
 .servicios,
 .nosotros,
@@ -131,7 +130,9 @@ footer {
 .testimonio,
 .equipo,
 .blog,
-.PreguntasF {
+.PreguntasF,
+.blog-page,
+.resumen-table {
   padding: 3rem 0;
 }
 
