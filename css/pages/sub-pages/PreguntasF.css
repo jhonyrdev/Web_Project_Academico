@@ -1,3 +1,26 @@
+.hero {
+  background-image:  url(/../../assets/img/img-banner/PreguntasF-banner.webp);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 40vh;
+}
+
+.contenedor-hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  height: 40vh;
+}
+
+.contenedor-hero h1 {
+  width: 100%;
+  font-size: clamp(1.5em, 2.5vw, 4em);
+  text-align: center;
+  font-weight: bold;
+}
+
 
 .pregunta input {
   display: none;
