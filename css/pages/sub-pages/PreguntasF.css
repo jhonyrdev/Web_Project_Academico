@@ -1,48 +1,45 @@
 .contenedor-preguntasf {
-      max-width: 700px;
-      margin: 30px auto;
-      font-family: Arial, sans-serif;
-    }
+  max-width: 700px;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+}
 
-    .pregunta {
-      border-bottom: 1px solid #ccc;
-    }
+.pregunta input {
+  display: none;
+}
 
-    .pregunta input {
-      display: none;
-    }
+.pregunta label {
+  display: block;
+  color: black;
+  padding: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  position: relative;
+}
 
-    .pregunta label {
-      display: block;
-      background: #8bc34a;
-      color: white;
-      padding: 15px;
-      font-weight: bold;
-      cursor: pointer;
-      position: relative;
-    }
+.pregunta label::before {
+  content: "+";
+  margin-right: 1em;
+  padding: 0.05em 0.25em;
+  background-color: #8bc34a;
+  color: #f9f9f9;
+  font-size: 1.25rem;
+  transition: transform 0.3s;
+}
 
-    .pregunta label::before {
-      content: "+";
-      position: absolute;
-      left: 10px;
-      font-size: 20px;
-      transition: transform 0.3s;
-    }
+.pregunta input:checked+label::before {
+  content: "−";
+}
 
-    .pregunta input:checked + label::before {
-      content: "−";
-    }
+.respuesta {
+  max-height: 0;
+  overflow: hidden;
+  color: #f9f9f9;
+  padding: 0 15px;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+}
 
-    .respuesta {
-      max-height: 0;
-      overflow: hidden;
-      background: #f9f9f9;
-      padding: 0 15px;
-      transition: max-height 0.3s ease, padding 0.3s ease;
-    }
-
-    .pregunta input:checked ~ .respuesta {
-      max-height: 300px;
-      padding: 15px;
-    }
+.pregunta input:checked~.respuesta {
+  max-height: 300px;
+  padding: 15px;
+}
