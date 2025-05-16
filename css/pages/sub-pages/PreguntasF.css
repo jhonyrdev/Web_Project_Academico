@@ -17,19 +17,21 @@
 .contenedor-hero h1 {
   width: 100%;
   font-size: clamp(1.5em, 2.5vw, 4em);
+  color: var(--texto-claro);
   text-align: center;
   font-weight: bold;
 }
-
 
 .pregunta input {
   display: none;
 }
 
 .pregunta label {
+  font-family: var(--fuente-secundaria);
   display: block;
-  color: var(--texto-oscuro);
-  padding: 15px;
+  color: var(--texto-secundario);
+  padding: 0.9375em; /* 15px -> 0.9375em */
+  font-size: 1.25rem;
   font-weight: bold;
   cursor: pointer;
   position: relative;
@@ -46,7 +48,7 @@
   background-color: var(--verde-hoja);
   color: var(--texto-claro);
   font-size: 1.25rem;
-  transition: transform 0.3s;
+
 }
 
 .pregunta input:checked+label::before {
@@ -57,11 +59,16 @@
   max-height: 0;
   overflow: hidden;
   color:var(--texto-oscuro);
-  padding: 0 15px;
+  padding: 0 0.9375em; /* 15px -> 0.9375em */
   transition: max-height 0.3s ease, padding 0.3s ease;
 }
 
+.respuesta p{
+  font-size: 1rem;
+  padding-left: clamp(2.8em, 3vw, 3em);
+}
+
 .pregunta input:checked~.respuesta {
-  max-height: 300px;
-  padding: 15px;
+  max-height: 18.75em; /* 300px -> 18.75em */
+  padding: 0.9375em;
 }
