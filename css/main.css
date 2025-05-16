@@ -32,10 +32,11 @@
   --blanco-apagado: #999999;
 
   /* Colores con Opacidad */
-  --fondo-opacidad: rgba(0, 0, 0, 0.3);
+    --fondo-opacidad: rgba(0, 0, 0, 0.3);
   --fondo-oscuro-opacidad: rgba(0, 0, 0, 0.5);
   --verde-pino-opacidad: rgba(34, 69, 37, 0.9);
   --verde-bosque-opacidad: rgba(53, 132, 56, 0.45);
+  --verde-casi-blanco-opacidad: rgba(243, 250, 243, 0.55);
 
   /* Tipografías */
   --fuente-principal: "Lora";
