@@ -1,3 +1,22 @@
+ /* banner blog */
+.banner-img-blog {
+  background-image: url("/assets/img/img-blog/banner-blog1.webp");
+  background-size: cover;
+  background-position: center;
+  height: 40vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+ /* Cuerpo blog */
+.banner-img-blog h1 {
+  color: var(--texto-oscuro); 
+  font-size: 3rem;
+  margin: 0;
+}
+
+
 .texto-blog-info h2 {
   color: var(--verde-pino);
   text-align: center;
@@ -39,23 +58,6 @@
     font-size: 0.95em;
     color: var(--texto-oscuro-2);
 }
-
-.banner-img-blog {
-  background-image: url("/assets/img/img-blog/banner-blog1.webp");
-  background-size: cover;
-  background-position: center;
-  height: 200px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.banner-img-blog h1 {
-  color: var(--texto-oscuro); 
-  font-size: 3rem;
-  margin: 0;
-}
-
 
 #blog{
     background-color: var(--color1);
