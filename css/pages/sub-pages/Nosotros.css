@@ -38,9 +38,7 @@
   font-weight: bold;
 }
 
-.contenedor-nosotros {
-  display: flex;
-  flex-wrap: wrap;             
+.contenedor-nosotros {          
   gap: 1.25em;
 }
 
@@ -111,13 +109,6 @@
 
 .equipo h2 strong{
   font-weight: bold;
-}
-
-.contenedor-equipo {
-  display: flex;
-  flex-wrap: wrap;          
-  gap: 2rem;                
-  justify-content: center; 
 }
 
 .miembro {
