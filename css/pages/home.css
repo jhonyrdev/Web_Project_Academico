@@ -112,8 +112,7 @@
 }
 
 .card-producto {
-  flex: 1 1 250px;
-  max-width: 300px;
+  width: 300px;
   background-color: white;
   border-radius: 0.5em;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -274,15 +273,14 @@
 .card-servicio {
   padding: 1em 2em;
   border-radius: 1em;
-  flex: 1 1 250px; 
-  max-width: 400px;
+  width: 300px;
   text-align: center;
 }
 
 .card-servicio i {
   background-color: var(--verde-hoja);
-  padding: clamp(1em, 2vw, 1.25em);
-  font-size: clamp(1.3rem, 2vw, 1.5rem);
+  padding: 1em;
+  font-size: 1.5rem;
   border-radius: 50%;
   color: var(--texto-claro);
   margin-bottom: 1rem;

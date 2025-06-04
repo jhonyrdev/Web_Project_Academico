@@ -94,10 +94,7 @@
   color: var(--verde-pastel);
 }
 
-.footer-info > div {
-  flex: 1;
-  max-width: 33.33%;
-}
+
 
 .informacion-contacto p {
   font-size: clamp(1rem, 2vw, 1.1rem);
