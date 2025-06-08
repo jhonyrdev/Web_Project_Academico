@@ -6,6 +6,7 @@
   }
 
   .cards-productos,
+  .navbar-logo,
   .blog-cards,
   .contenedor-servicios,
   .contenedor-nosotros,
@@ -14,10 +15,6 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-  }
-
-  .nav-menu {
-    display: none;
   }
 
   .img-nosotros {
@@ -37,9 +34,15 @@
   .footer-info {
     display: flex;
     flex-direction: column;
-    justify-content: left;
+    justify-content: center;
+    align-items: center;
     gap: 1.25rem;
+    text-align: center;
   }
+  .redes-sociales-iconos {
+  justify-content: center;
+  align-items: center;
+}
 }
 
 /* Movil standar */
