@@ -117,10 +117,11 @@ footer {
 .testimonio h2,
 .equipo h2,
 .contenedor-contacto h2,
-.table h2{
+.blog h2,
+.resumen-table h2{
   text-align: center;
-  font-size: 2.2rem;
-  margin-bottom: 2rem;
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+  margin-bottom: 0rem;
 }
 
 .servicios,
@@ -146,4 +147,15 @@ footer {
   justify-content: center;
   gap: 2rem;
   flex-wrap: nowrap;
+}
+
+.nosotros p,
+.productos p,
+.testimonio p,
+.blog p,
+.resumen-table p{
+  text-align: center;
+  font-size: clamp(0.8rem, 2.5vw, 1rem);
+  margin-bottom: 2em;
+  color: var(--texto-oscuro-2);
 }

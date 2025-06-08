@@ -75,7 +75,7 @@
 }
 
 .info-nosotros p {
-  font-size: clamp(0.5rem, 2vw, 1rem);
+  font-size: clamp(0.85rem, 2vw, 1rem);
   margin: 0.8rem 0;
   line-height: 1.5;
   color: var(--texto-oscuro-2);
@@ -86,29 +86,21 @@
   display: inline-block;
   border-radius: 0.5em;
   padding: clamp(0.5em, 2vw, 1em) clamp(0.5em, 2vw, 2em);
-  background-color: var(--verde-hoja);
-  color: var(--texto-claro);
+  border: 0.05rem solid var(--verde-hoja);
+  background-color: var(--verde-casi-blanco);
+  color: var(--texto-oscuro);
   font-weight: bold;
 }
 
 .info-nosotros a:hover {
-  background-color: var(--verde-bosque);
+  background-color: var(--verde-hoja);
+  color: var(--texto-claro);
+  border: none;
 }
 
 /* Seccion Productos Destacados */
 .productos {
   background-color: var(--verde-casi-blanco);
-}
-
-.productos h2 {
-  margin-bottom: 0;
-}
-
-.productos p {
-  text-align: center;
-  font-size: clamp(0.5rem, 2.5vw, 1rem);
-  margin-bottom: 2em;
-  color: var(--texto-oscuro-2);
 }
 
 .card-producto {
@@ -202,18 +194,6 @@
 }
 
 /* Seccion Blog */
-.blog h2 {
-  text-align: center;
-  font-size: clamp(1.8rem, 2.5vw, 2.2rem);
-}
-
-.blog p {
-  text-align: center;
-  font-size: clamp(0.5rem, 2.5vw, 1rem);
-  margin-bottom: 2rem;
-  color: var(--texto-oscuro-2);
-}
-
 .blog-card {
   display: flex;
   flex: 1 1 300px;
@@ -254,7 +234,7 @@
 }
 
 .blog-content p {
-  font-size: clamp(0.05rem, 2vw, 0.95rem);
+  font-size: clamp(0.85rem, 2vw, 0.1rem);
   color: var(--texto-oscuro-2);
   line-height: 1.5;
   text-align: start;
@@ -301,14 +281,22 @@
 
 /*selector html de table Impacto*/
 
+.table{
+  overflow-x: auto;
+  width: 100%;
+}
+
+
 table {
   border: 1px solid var(--verde-bosque);
   border-collapse: collapse;
-  width: 100%;
+  min-width: 600px;
+  font-family: var(--fuente-secundaria);
 }
 
 td,
 th {
+  font-weight: 800;
   border: 1px solid var(--verde-bosque);
   text-align:center;
   padding:12px;
@@ -316,13 +304,12 @@ th {
 
 thead,
 tfoot {
+  font-weight: 100;
   background-color: var(--verde-casi-blanco);
 }
 
 tfoot,
 td {
-  text-align: right;
-  font-style: italic;
-  font-weight: bold;
+  font-weight: 400;
   text-align: center;
 }

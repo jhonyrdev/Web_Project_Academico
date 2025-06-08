@@ -1,5 +1,10 @@
 /* Movil pequeños */
-@media (max-width: 479px) {
+@media (max-width: 489px) {
+  header .contenedor,
+  .contenedor {
+    padding: 0rem clamp(2rem, 2.5vw, 3rem);
+  }
+
   .cards-productos,
   .blog-cards,
   .contenedor-servicios,
@@ -11,21 +16,34 @@
     align-items: center;
   }
 
-  .img-nosotros,
+  .nav-menu {
+    display: none;
+  }
+
+  .img-nosotros {
+    display: none;
+  }
+
   .info-nosotros {
     width: 100%;
+  }
+
+  .info-nosotros a {
+    font-size: 0.85rem;
+    border-radius: 0.3em;
+    padding: clamp(0.5em, 2vw, 1em) clamp(0.5em, 2vw, 2em);
   }
 
   .footer-info {
     display: flex;
     flex-direction: column;
     justify-content: left;
-    gap: 2rem;
+    gap: 1.25rem;
   }
 }
 
 /* Movil standar */
-@media (min-width: 480px) and (max-width: 767px) {
+@media (min-width: 490px) and (max-width: 767px) {
   .cards-productos,
   .blog-cards,
   .contenedor-servicios,
@@ -37,16 +55,20 @@
     align-items: center;
   }
 
-  .img-nosotros,
+  .img-nosotros {
+    display: none;
+  }
+
   .info-nosotros {
     width: 100%;
   }
+  
 
   .footer-info {
     display: flex;
     flex-direction: column;
     justify-content: left;
-    gap: 2rem;
+    gap: 1rem;
   }
 }
 
@@ -55,7 +77,6 @@
   .cards-productos,
   .blog-cards,
   .contenedor-servicios,
-  .contenedor-nosotros,
   .contenedor-equipo {
     display: flex;
     flex-direction: column;
@@ -67,12 +88,5 @@
   .img-nosotros,
   .info-nosotros {
     width: 100%;
-  }
-
-  .footer-info {
-    display: flex;
-    flex-direction: column;
-    justify-content: left;
-    gap: 2rem;
   }
 }

@@ -42,13 +42,13 @@
   gap: 1.25em;
 }
 
-.img-nosotros,
+.img-page-nosotros,
 .info-nosotros {
   flex: 1 1 300px;            
   min-width: 280px;           
 }
 
-.img-nosotros img{
+.img-page-nosotros img{
   width: 100%;
   height: auto;
   display: block;
@@ -140,6 +140,6 @@
 }
 
 .miembro img:hover {
-  transform: scale(1.05);   /* Efecto hover suave */
+  transform: scale(1.05); 
 }
 

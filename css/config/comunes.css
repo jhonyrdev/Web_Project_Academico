@@ -4,12 +4,6 @@
   display: flex;
   flex-direction: column;
 }
-
-.icons-header {
-  display: flex;
-  justify-content: flex-end;
-}
-
 .contenedor-navbar {
   padding: 0.5em 0;
 }
@@ -21,10 +15,15 @@
 }
 
 .contenedor-header-superior {
-  background-color: var(--verde-casi-blanco);
-  padding: 0.6em 0;
+  background-color: var(--verde-musgo);
+  padding: 0.8em 0;
 }
-/* header - icons */
+
+.contenedor-header-superior p{
+  color: var(--texto-claro);
+  font-size: clamp(0.75rem, 2vw, 0.95rem);
+  text-align: center;
+}
 
 /* header - logo */
 .navbar-logo .logo img {
@@ -36,7 +35,7 @@
 .nav-menu {
   display: flex;
   gap: clamp(1rem, 4vw, 2rem);
-  font-size: clamp(1.15rem, 2.5vw, 1.25rem);
+  font-size: clamp(1.10rem, 2.5vw, 1.25rem);
 }
 
 .nav-menu li {
@@ -84,8 +83,8 @@
 .enlaces-rapidos h3,
 .redes-sociales h3 {
   color: var(--texto-claro);
-  font-size: clamp(1.15rem, 2vw, 1.3rem);
-  margin-bottom: 1em;
+  font-size: clamp(1.3rem, 2vw, 1.6rem);
+  margin-bottom: 0.8em;
 }
 
 .informacion-contacto,
@@ -95,9 +94,8 @@
 }
 
 
-
 .informacion-contacto p {
-  font-size: clamp(1rem, 2vw, 1.1rem);
+  font-size: clamp(1.1rem, 2vw, 1.2rem);
   font-weight: 400;
   margin-bottom: 0.5em;
 }
@@ -107,9 +105,10 @@
 }
 
 .enlaces-rapidos a {
+  font-family: var(--fuente-secundaria);
   display: block;
   margin-bottom: 0.5em;
-  font-size: clamp(1.1rem, 2vw, 1.3rem);
+  font-size: clamp(1.15rem, 2vw, 1.3rem);
 }
 
 .redes-sociales-iconos {
@@ -138,6 +137,5 @@
 }
 
 .footer-creditos span {
-  font-size: clamp(0.8rem, 2vw, 1.05rem);
+  font-size: 1.2rem;
 }
-
