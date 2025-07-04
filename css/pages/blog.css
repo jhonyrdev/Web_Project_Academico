@@ -152,7 +152,6 @@
     font-size: 0.9rem;
   }
 
-  /* FORZAMOS imágenes uniformes en móviles */
   .fila img.ajustar_img,
   .columna img.ajustar_img,
   .blog-flex img.ajustar_img,
@@ -173,7 +172,26 @@
 
 /*Celulares estandar*/
 @media (min-width: 490px) and (max-width: 767px){
+  .blog-flex {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-wrap: nowrap; 
+  }
 
+  .texto-blog-info {
+    order: 1;
+    width: 100%;
+  }
+
+  .blog-flex img.blog-img {
+    order: 2;
+    margin-top: 1rem;
+    max-width: 80%;
+    height: auto;
+    display: block;
+  }
 }
 
 /* Tables y Laptops Medianos */
