@@ -25,6 +25,7 @@
 
 .texto-blog-info p {
   line-height: 1.5;
+  text-align: justify;
 }
 
 .fila {
@@ -46,6 +47,7 @@
     height: auto;
     max-height: 200px;
     object-fit: cover;
+    border-radius: 10px;
 }
 
 .columna h3 {
@@ -80,6 +82,8 @@
 .texto-blog h2 {
   color: var(--verde-pino);
   text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
 }
 
 .blog-flex img.ajustar_img {
@@ -103,23 +107,29 @@
 
 /*Celulares pequeños*/
 @media (max-width: 489px){
-    .banner-img-blog {
+
+  .banner-img-blog {
     height: 25vh;
     padding: 1rem;
   }
 
   .banner-img-blog h1 {
-    font-size: 1.8rem;
+    font-size: 2rem;
     text-align: center;
+  }
+
+  .texto-blog-info {
+    padding: 0 1rem;
   }
 
   .texto-blog-info h2 {
     font-size: 1.4rem;
+    text-align: center;
   }
 
   .texto-blog-info p {
     font-size: 0.95rem;
-    padding: 0 1rem;
+    line-height: 1.6;
     text-align: justify;
   }
 
@@ -131,6 +141,7 @@
 
   .columna {
     flex: 1 1 100%;
+    text-align: center;
   }
 
   .columna h3 {
@@ -141,8 +152,16 @@
     font-size: 0.9rem;
   }
 
-  .ajustar_img {
-    max-height: 150px;
+  /* FORZAMOS imágenes uniformes en móviles */
+  .fila img.ajustar_img,
+  .columna img.ajustar_img,
+  .blog-flex img.ajustar_img,
+  img.ajustar_img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
   }
 
   .blog-flex {
@@ -150,35 +169,6 @@
     align-items: center;
     gap: 1.5rem;
   }
-
-  .blog-flex img.ajustar_img {
-    max-width: 100%;
-    height: auto;
-  }
-
-  .texto-blog-info {
-    padding: 0 1rem;
-    text-align: center;
-  }
-
-  .texto-blog h2 {
-    font-size: 1.3rem;
-  }
-
-  .footer-info {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 1.25rem;
-    text-align: center;
-  }
-
-  .redes-sociales-iconos {
-    justify-content: center;
-    align-items: center;
-  }
-
 }
 
 /*Celulares estandar*/
