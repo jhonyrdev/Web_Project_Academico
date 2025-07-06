@@ -7,7 +7,7 @@ export function ProductSlider() {
 
   const cardWidth = slider.querySelector('.card-producto').offsetWidth + 16; // +gap
 
-  // 👉 Avanzar uno
+  // Avanzar uno
   const nextSlide = () => {
     const firstCard = slider.firstElementChild;
     slider.scrollBy({ left: cardWidth, behavior: 'smooth' });
@@ -18,7 +18,7 @@ export function ProductSlider() {
     }, 300);
   };
 
-  // 👈 Retroceder uno
+  // Retroceder uno
   const prevSlide = () => {
     const lastCard = slider.lastElementChild;
     slider.insertBefore(lastCard, slider.firstElementChild);
@@ -52,9 +52,9 @@ export function ProductSlider() {
     isDragging = false; // Solo una vez por swipe
 
     if (deltaX < 0) {
-      nextSlide(); // Swipe izquierda ➡️
+      nextSlide(); // Swipe izquierda 
     } else {
-      prevSlide(); // Swipe derecha ⬅️
+      prevSlide(); // Swipe derecha 
     }
   });
 
