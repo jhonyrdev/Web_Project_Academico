@@ -134,13 +134,16 @@
   }
 
   .fila {
-    flex-direction: column;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 1rem;
     padding: 1rem 0;
   }
 
   .columna {
-    flex: 1 1 100%;
+    flex: 1 1 calc(50% - 1rem);
+    max-width: 48%;
     text-align: center;
   }
 
@@ -192,9 +195,4 @@
     height: auto;
     display: block;
   }
-}
-
-/* Tables y Laptops Medianos */
-@media (min-width: 768px) and (max-width: 1025px){
-
 }
