@@ -91,8 +91,16 @@ button {
   background: none;
 }
 
-.menu-movil {
+.boton-movil {
   display: none;
+}
+
+.menuMobile{
+  display: none;;
+}
+
+#mainHeader {
+  transition: all 0.3s ease;
 }
 
 header .contenedor,
@@ -112,13 +120,8 @@ footer {
   background-repeat: no-repeat;
 }
 
-.nosotros h2,
-.productos h2,
-.testimonio h2,
-.equipo h2,
 .contenedor-contacto h2,
-.blog h2,
-.resumen-table h2{
+.titulo-contenedor{
   text-align: center;
   font-size: clamp(1.7rem, 3vw, 2.2rem);
   margin-bottom: 0rem;
@@ -138,6 +141,7 @@ footer {
 }
 
 .cards-productos,
+.blog-flex,
 .blog-cards, 
 .contenedor-servicios,
 .contenedor-nosotros,
@@ -149,11 +153,7 @@ footer {
   flex-wrap: nowrap;
 }
 
-.nosotros p,
-.productos p,
-.testimonio p,
-.blog p,
-.resumen-table p{
+.info-contenedor{
   text-align: center;
   font-size: clamp(0.8rem, 2.5vw, 1rem);
   margin-bottom: 2em;
