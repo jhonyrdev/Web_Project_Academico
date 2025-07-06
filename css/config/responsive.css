@@ -1,3 +1,10 @@
+@media (max-width: 297px) {
+    .menuMobile.activo {
+    display: block;
+    margin-top: 122px;
+  }
+}
+
 /* Movil pequeños */
 @media (max-width: 576px) {
   header .contenedor,
@@ -43,7 +50,6 @@
 
   .menuMobile.activo {
     display: block;
-    top: calc(10% - 10px);
   }
 
   .has-submenu-mobile li a {

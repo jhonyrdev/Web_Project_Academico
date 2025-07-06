@@ -89,12 +89,14 @@
 }
 
 .menuMobile {
+  position: absolute;
+  margin-top: 108px;
   width: 100%;
   top: 0;
   left: 0;
   background-color: var(--fondo-claro);
   box-shadow: 0 4px 4px var(--fondo-opacidad);
-  z-index: 999;
+  z-index: 1100;
 }
 
 .nav-menu-mobile a,
