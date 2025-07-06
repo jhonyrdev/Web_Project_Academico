@@ -1,45 +1,81 @@
 <!-- Header - nav -->
-<header>
-    <div class="header-container">
-      <div class="contenedor-header-superior">
-        <p class="offer-animation">Lorem ipsum dolor sit amet consectetur adipisicing elit!</p>
-      </div>
+<header id="mainHeader">
+  <div class="header-container">
+    <div class="contenedor-header-superior">
+      <p class="offer-animation">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit!
+      </p>
+    </div>
 
-      <!-- Navigation Bar / Barra de navegación -->
-      <div class="contenedor-navbar">
+    <!-- Navigation Bar / Barra de navegación -->
+    <div class="contenedor-navbar">
+      <div class="contenedor navbar-logo">
         <!-- Logo -->
-        <div class="contenedor navbar-logo">
-          <div class="logo">
-            <a href="../../index.html" aria-label="OrganiQ">
-              <img
-                src="../../assets/img/logo-page.webp"
-                alt="OrganiQ imagen logo"
-              />
-            </a>
-          </div>
-          <nav aria-label="Navegación principal">
-            <ul class="nav-menu">
-              <li><a href="../../index.html">Inicio</a></li>
-              <li><a href="../../pages/404.html">Productos</a></li>
-              <li><a href="../../pages/blog.html">Blog</a></li>
-              <li class="has-submenu">
-                <span aria-haspopup="true">Más</span>
-                <ul class="submenu">
-                  <li><a href="../../pages/sub-pages/Nosotros.html">Sobre Nosotros</a></li>
-                  <li>
-                    <a href="../../pages/sub-pages/PreguntasF.html">Preguntas Frecuentes (QA)</a>
-                  </li>
-                  <li><a href="../../pages/sub-pages/Contacto.html">Contacto</a></li>
-                </ul>
+        <div class="logo">
+          <a href="../../index.html" aria-label="OrganiQ">
+            <img
+              src="../../assets/img/logo-page.webp"
+              alt="OrganiQ imagen logo"
+            />
+          </a>
+        </div>
+        <nav aria-label="Navegación principal">
+          <ul class="nav-menu">
+            <li><a href="../../index.html">Inicio</a></li>
+            <li><a href="../../pages/404.html">Productos</a></li>
+            <li><a href="../../pages/blog.html">Blog</a></li>
+            <li class="has-submenu">
+              <span aria-haspopup="true">Más</span>
+              <ul class="submenu">
+                <li>
+                  <a href="../../pages/sub-pages/Nosotros.html"
+                    >Sobre Nosotros</a
+                  >
+                </li>
+                <li>
+                  <a href="../../pages/sub-pages/PreguntasF.html"
+                    >Preguntas Frecuentes (QA)</a
+                  >
+                </li>
+                <li>
+                  <a href="../../pages/sub-pages/Contacto.html">Contacto</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+        <!-- Button Hamburguesa / Botón Hamburguesa-->
+        <button class="boton-movil" type="button" title="Abrir menú" aria-label="Abrir menú">
+          <i class="fas fa-bars"></i>
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu / Menu Movil-->
+    <div id="navMobile" class="menuMobile">
+      <nav aria-label="Navegación principal">
+        <ul class="contenedor nav-menu-mobile">
+          <li><a href="../../index.html">Inicio</a></li>
+          <li><a href="../../pages/404.html">Productos</a></li>
+          <li><a href="../../pages/blog.html">Blog</a></li>
+          <li class="has-submenu-mobile">
+            <span aria-haspopup="true">Más</span>
+            <ul class="submenu-mobile">
+              <li>
+                <a href="../../pages/sub-pages/Nosotros.html">Acerca De</a>
+              </li>
+              <li>
+                <a href="../../pages/sub-pages/PreguntasF.html"
+                  >Preguntas Frecuentes (QA)</a
+                >
+              </li>
+              <li>
+                <a href="../../pages/sub-pages/Contacto.html">Contacto</a>
               </li>
             </ul>
-          </nav>
-        </div>
-      </div>
-
-      <!-- Mobile Menu / Menu Movil-->
-      <button class="menu-movil" type="submit" title="menu">
-        <i class="fas fa-bars"></i>
-      </button>
+          </li>
+        </ul>
+      </nav>
     </div>
-  </header>
+  </div>
+</header>
