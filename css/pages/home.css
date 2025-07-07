@@ -205,6 +205,36 @@
 .testimonio {
   background-color: var(--verde-palido);
   text-align: center;
+  padding: 3rem 0;
+}
+
+.list-testimonios {
+  display: flex;
+  overflow: hidden;
+  scroll-behavior: auto;
+  gap: 1rem;
+  padding-bottom: 0.5rem;
+}
+
+.list-testimonios::-webkit-scrollbar {
+  display: none;
+}
+
+.card-testimonio {
+  flex: 0 0 calc(100% / 3);
+  box-sizing: border-box;
+  padding: 1.5rem;
+  background-color: white;
+  border-radius: 1em;
+  box-shadow: 0 4px 6px var(--fondo-opacidad);
+  text-align: left;
+}
+
+.contenedor-TestimonioSlider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .contenedor-testimonio {
@@ -216,15 +246,21 @@
   box-shadow: 0 4px 12px var(--fondo-opacidad);
 }
 
-.contenedor-testimonio .comentario {
-  font-size: 0.9rem;
-  color: var(--texto-secundario);
-  margin-bottom: 1em;
-}
-
-.contenedor-testimonio .autor {
+.card-testimonio .autor {
   font-weight: bold;
   color: var(--verde-hoja);
+  text-align: right;
+}
+
+.contenedor-TestimonioSlider .pre-btn,
+.contenedor-TestimonioSlider .next-btn {
+  background: transparent;
+  border: none;
+  font-size: 2rem;
+  color: var(--verde-hoja);
+  cursor: pointer;
+  z-index: 1;
+  padding: 0 1rem;
 }
 
 /* Seccion Blog */
