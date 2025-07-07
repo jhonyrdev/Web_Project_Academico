@@ -205,26 +205,44 @@
 .testimonio {
   background-color: var(--verde-palido);
   text-align: center;
+  padding: 3rem 0;
 }
 
-.contenedor-testimonio {
-  max-width: 600px;
-  margin: 0 auto;
-  background-color: white;
-  padding: 2em;
+.contenedor-Testimonio {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.list-testimonios {
+  display: flex;
+  overflow: hidden;
+  scroll-behavior: auto;
+  gap: 1rem;
+  padding-bottom: 0.5rem;
+}
+
+.list-testimonios::-webkit-scrollbar {
+  display: none;
+}
+
+.card-testimonio {
+  flex: 0 0 calc(100% / 3);
+  box-sizing: border-box;
+  padding: 1.5rem;
+  background-color: var(--fondo-claro);
   border-radius: 1em;
-  box-shadow: 0 4px 12px var(--fondo-opacidad);
+  box-shadow: 0 4px 6px var(--fondo-opacidad);
+  text-align: left;
 }
 
-.contenedor-testimonio .comentario {
-  font-size: 0.9rem;
-  color: var(--texto-secundario);
-  margin-bottom: 1em;
-}
 
-.contenedor-testimonio .autor {
+
+.card-testimonio .autor {
   font-weight: bold;
   color: var(--verde-hoja);
+  text-align: right;
 }
 
 /* Seccion Blog */

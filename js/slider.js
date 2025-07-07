@@ -1,64 +1,68 @@
-export function ProductSlider() {
-  const slider = document.querySelector('.list-productos');
-  const nextBtn = document.querySelector('.next-btn');
-  const prevBtn = document.querySelector('.pre-btn');
+export function Slider() {
+  const sliders = document.querySelectorAll('.slider-wrapper');
 
-  if (!slider || !nextBtn || !prevBtn) return;
+  sliders.forEach((wrapper) => {
+    const slider = wrapper.querySelector('.list');
+    const nextBtn = wrapper.querySelector('.next-btn');
+    const prevBtn = wrapper.querySelector('.pre-btn');
 
-  const cardWidth = slider.querySelector('.card-producto').offsetWidth + 16; // +gap
+    if (!slider || !nextBtn || !prevBtn) return;
 
-  // Avanzar uno
-  const nextSlide = () => {
-    const firstCard = slider.firstElementChild;
-    slider.scrollBy({ left: cardWidth, behavior: 'smooth' });
+    const card = slider.querySelector('.card');
+    if (!card) return;
 
-    setTimeout(() => {
-      slider.appendChild(firstCard);
-      slider.scrollLeft -= cardWidth;
-    }, 300);
-  };
+    const cardWidth = card.offsetWidth + 16; // +gap
 
-  // Retroceder uno
-  const prevSlide = () => {
-    const lastCard = slider.lastElementChild;
-    slider.insertBefore(lastCard, slider.firstElementChild);
-    slider.scrollLeft += cardWidth;
+    const nextSlide = () => {
+      const firstCard = slider.firstElementChild;
+      slider.scrollBy({ left: cardWidth, behavior: 'smooth' });
 
-    setTimeout(() => {
-      slider.scrollBy({ left: -cardWidth, behavior: 'smooth' });
-    }, 20);
-  };
+      setTimeout(() => {
+        slider.appendChild(firstCard);
+        slider.scrollLeft -= cardWidth;
+      }, 300);
+    };
 
-  nextBtn.addEventListener('click', nextSlide);
-  prevBtn.addEventListener('click', prevSlide);
+    const prevSlide = () => {
+      const lastCard = slider.lastElementChild;
+      slider.insertBefore(lastCard, slider.firstElementChild);
+      slider.scrollLeft += cardWidth;
 
-  // 📱 Swipe soporte táctil
-  let startX = 0;
-  let isDragging = false;
+      setTimeout(() => {
+        slider.scrollBy({ left: -cardWidth, behavior: 'smooth' });
+      }, 20);
+    };
 
-  slider.addEventListener('touchstart', (e) => {
-    startX = e.touches[0].clientX;
-    isDragging = true;
-  });
+    nextBtn.addEventListener('click', nextSlide);
+    prevBtn.addEventListener('click', prevSlide);
 
-  slider.addEventListener('touchmove', (e) => {
-    if (!isDragging) return;
-    const currentX = e.touches[0].clientX;
-    const deltaX = currentX - startX;
+    // 📱 Soporte táctil
+    let startX = 0;
+    let isDragging = false;
 
-    // No hacer nada si swipe es muy corto
-    if (Math.abs(deltaX) < 50) return;
+    slider.addEventListener('touchstart', (e) => {
+      startX = e.touches[0].clientX;
+      isDragging = true;
+    });
 
-    isDragging = false; // Solo una vez por swipe
+    slider.addEventListener('touchmove', (e) => {
+      if (!isDragging) return;
+      const currentX = e.touches[0].clientX;
+      const deltaX = currentX - startX;
 
-    if (deltaX < 0) {
-      nextSlide(); // Swipe izquierda 
-    } else {
-      prevSlide(); // Swipe derecha 
-    }
-  });
+      if (Math.abs(deltaX) < 50) return;
 
-  slider.addEventListener('touchend', () => {
-    isDragging = false;
+      isDragging = false;
+
+      if (deltaX < 0) {
+        nextSlide();
+      } else {
+        prevSlide();
+      }
+    });
+
+    slider.addEventListener('touchend', () => {
+      isDragging = false;
+    });
   });
 }
