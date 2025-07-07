@@ -134,13 +134,19 @@
   }
 
   .fila {
-    flex-direction: column;
+    flex-direction: row;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
     gap: 1rem;
     padding: 1rem 0;
   }
 
   .columna {
-    flex: 1 1 100%;
+    flex: 0 0 48%;
+    max-width: 48%;
+    box-sizing: border-box;
+    margin-bottom: 1rem;
     text-align: center;
   }
 
@@ -152,10 +158,7 @@
     font-size: 0.9rem;
   }
 
-  .fila img.ajustar_img,
-  .columna img.ajustar_img,
-  .blog-flex img.ajustar_img,
-  img.ajustar_img {
+  .fila img.ajustar_img{
     width: 100%;
     height: 200px;
     object-fit: cover;
@@ -192,9 +195,4 @@
     height: auto;
     display: block;
   }
-}
-
-/* Tables y Laptops Medianos */
-@media (min-width: 768px) and (max-width: 1025px){
-
 }
