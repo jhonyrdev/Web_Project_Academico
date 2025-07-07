@@ -349,6 +349,10 @@
 }
 
 /*selector html de table Impacto*/
+.resumen-table {
+  background-color: var(--verde-palido);
+}
+
 
 .table{
   overflow-x: auto;
@@ -358,6 +362,7 @@
 
 table {
   border: 1px solid var(--verde-bosque);
+  background-color: var(--fondo-claro);
   border-collapse: collapse;
   width: 100%;
   font-family: var(--fuente-secundaria);
@@ -374,7 +379,6 @@ th {
 thead,
 tfoot {
   font-weight: 100;
-  background-color: var(--verde-casi-blanco);
 }
 
 tfoot,
