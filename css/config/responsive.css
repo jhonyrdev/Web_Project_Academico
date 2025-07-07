@@ -78,7 +78,7 @@
     display: none;
   }
 
-  .card-producto {
+  .card-producto, .card-testimonio {
     flex: 0 0 calc(100% / 1);
   }
 
@@ -208,7 +208,7 @@
     display: none;
   }
 
-  .card-producto {
+  .card-producto, .card-testimonio {
     flex: 0 0 calc(100% / 2);
   }
 
