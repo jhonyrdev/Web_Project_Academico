@@ -20,3 +20,22 @@ export function Scroll() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 }
+
+export function AnimateOnScroll() {
+  const elementsToAnimate = document.querySelectorAll('.animate-on-scroll');
+
+  if (elementsToAnimate.length === 0) return;
+
+  const observer = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('animate-in');
+        observer.unobserve(entry.target); // Solo una vez
+      }
+    });
+  }, {
+    threshold: 0.2
+  });
+
+  elementsToAnimate.forEach(el => observer.observe(el));
+}
