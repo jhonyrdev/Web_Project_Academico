@@ -13,7 +13,7 @@ export function Scroll() {
   }
 
   window.addEventListener('scroll', toggleScrollBtn);
-  toggleScrollBtn(); // Ejecutar al cargar
+  toggleScrollBtn(); 
 
   // Volver al tope al hacer clic
   scrollBtn.addEventListener('click', () => {
@@ -30,7 +30,26 @@ export function AnimateOnScroll() {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
         entry.target.classList.add('animate-in');
-        observer.unobserve(entry.target); // Solo una vez
+        observer.unobserve(entry.target); 
+      }
+    });
+  }, {
+    threshold: 0.2
+  });
+
+  elementsToAnimate.forEach(el => observer.observe(el));
+}
+
+export function AnimateOnScroll1() {
+  const elementsToAnimate = document.querySelectorAll('.animate-on-scroll1');
+
+  if (elementsToAnimate.length === 0) return;
+
+  const observer = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('animate-in1');
+        observer.unobserve(entry.target); 
       }
     });
   }, {

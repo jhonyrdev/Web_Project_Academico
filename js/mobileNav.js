@@ -6,7 +6,7 @@ export function menuMobile() {
 
     // Toggle al hacer clic en el botón
     btn.addEventListener("click", (e) => {
-        e.stopPropagation(); // Evita que el clic propague al documento
+        e.stopPropagation(); 
         navMobile.classList.toggle("activo");
         btn.classList.toggle("abierto");
     });
